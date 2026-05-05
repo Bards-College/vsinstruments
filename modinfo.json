@@ -1,13 +1,15 @@
 {
     "type": "code",
     "modid": "vsinstrumentsbase",
-    "name": "VSinstruments Base",
+    "name": "VSInstruments Base (MIDI Fork)",
     "authors": [
-        "Quacksol"
+        "Quacksol", 
+        "_ex0_",
+        "nadyamcg"
     ],
-    "description": "Base for the instruments mod",
-    "version": "2.0.6",
+    "description": "Base for the instruments mod, MIDI fork. Instrument pack included for debugging purposes. Early build!",
+    "version": "4.0.0",
     "dependencies": {
-        "game": "1.21.5"
+        "game": "1.22.0"
     }
 }
