@@ -1,6 +1,5 @@
 ﻿using Melanchall.DryWetMidi.Common;
 
-
 namespace VSInstrumentsBase.src.Midi;
 
 public static class InstrumentExtensions
